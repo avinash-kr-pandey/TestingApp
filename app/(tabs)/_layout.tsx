@@ -2,8 +2,10 @@ import { Tabs } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import { View, StyleSheet, Text, TouchableOpacity } from "react-native";
 import { useDispatch, useSelector } from "react-redux";
-import { RootState } from "../store/store";
-import { CartItem, toggleCart } from "../store/cartSlice";
+import { RootState } from "@/components/store/store";
+import { CartItem, toggleCart } from "@/components/store/cartSlice";
+// import { RootState } from "../store/store";
+// import { CartItem, toggleCart } from "../store/cartSlice";
 // import { toggleCart } from "../store/cartSlice";
 // import { CartItem } from "../store/cartSlice";
 
@@ -213,3 +215,4 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
 });
+

@@ -12,14 +12,16 @@ import {
 } from "react-native";
 import { useDispatch, useSelector } from "react-redux";
 import { Ionicons } from "@expo/vector-icons";
-import { RootState } from "@/app/store/store";
-import {
-  clearCart,
-  hideCart,
-  removeFromCart,
-  updateQuantity,
-} from "@/app/store/cartSlice";
+// import { RootState } from "@/app/store/store";
+// import {
+//   clearCart,
+//   hideCart,
+//   removeFromCart,
+//   updateQuantity,
+// } from "@/app/store/cartSlice";
 import { router } from "expo-router";
+import { RootState } from "../store/store";
+import { clearCart, hideCart, removeFromCart, updateQuantity } from "../store/cartSlice";
 
 // Define the CartItem type based on your cart slice structure
 interface CartItem {

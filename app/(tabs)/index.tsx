@@ -9,13 +9,14 @@ import {
 } from "react-native";
 import { useDispatch, useSelector } from "react-redux";
 import { useRouter } from "expo-router";
-import { getProducts } from "../store/productsSlice";
-import { RootState } from "../store/store";
+
 import LoadingSpinner from "@/components/shared/LoadingSpinner";
 import BannerSection from "@/components/home/BannerSection";
 import CategorySection from "@/components/home/CategorySection";
 import AdSection from "@/components/home/AdSection";
 import ProductGrid from "@/components/home/ProductGrid";
+import { RootState } from "@/components/store/store";
+import { getProducts } from "@/components/store/productsSlice";
 
 export default function HomeScreen() {
   const dispatch = useDispatch();

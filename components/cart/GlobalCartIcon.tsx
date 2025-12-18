@@ -9,9 +9,11 @@ import {
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useDispatch, useSelector } from "react-redux";
-import { RootState } from "@/app/store/store";
-import { toggleCart } from "@/app/store/cartSlice";
-import { CartItem } from "@/app/store/cartSlice"; // Import CartItem type
+import { RootState } from "../store/store";
+import { CartItem, toggleCart } from "../store/cartSlice";
+// import { RootState } from "@/app/store/store";
+// import { toggleCart } from "@/app/store/cartSlice";
+// import { CartItem } from "@/app/store/cartSlice"; 
 
 export default function GlobalCartIcon() {
   const dispatch = useDispatch();

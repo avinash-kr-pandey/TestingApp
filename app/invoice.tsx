@@ -13,7 +13,8 @@ import {
 import { useRouter, useLocalSearchParams } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import { useDispatch } from "react-redux";
-import { clearCart } from "@/app/store/cartSlice";
+import { clearCart } from "@/components/store/cartSlice";
+// import { clearCart } from "@/app/store/cartSlice";
 
 // Define the params interface without extending Route
 interface InvoiceParams {

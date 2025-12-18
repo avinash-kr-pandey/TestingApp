@@ -14,9 +14,11 @@ import {
 import { useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import { useSelector, useDispatch } from "react-redux";
-import { RootState } from "@/app/store/store";
-import { clearCart } from "@/app/store/cartSlice";
-import { CartItem } from "@/app/store/cartSlice"; // Import CartItem type
+import { RootState } from "@/components/store/store";
+import { CartItem, clearCart } from "@/components/store/cartSlice";
+// import { RootState } from "@/app/store/store";
+// import { clearCart } from "@/app/store/cartSlice";
+// import { CartItem } from "@/app/store/cartSlice"; 
 
 interface ShippingForm {
   fullName: string;

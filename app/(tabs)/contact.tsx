@@ -1,14 +1,14 @@
+import { Ionicons } from "@expo/vector-icons";
 import React, { useState } from "react";
 import {
-  View,
+  Alert,
+  ScrollView,
+  StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
-  StyleSheet,
-  ScrollView,
-  Alert,
+  View,
 } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
 
 export default function ContactScreen() {
   const [name, setName] = useState("");
@@ -92,7 +92,7 @@ export default function ContactScreen() {
           <Ionicons name="mail" size={24} color="#007AFF" />
           <View style={styles.contactTextContainer}>
             <Text style={styles.contactLabel}>Email</Text>
-            <Text style={styles.contactValue}>hr@autviz.in</Text>
+            <Text style={styles.contactValue}>hr@GoldCrownlabs.in</Text>
           </View>
         </View>
 
@@ -100,7 +100,7 @@ export default function ContactScreen() {
           <Ionicons name="call" size={24} color="#007AFF" />
           <View style={styles.contactTextContainer}>
             <Text style={styles.contactLabel}>Phone</Text>
-            <Text style={styles.contactValue}>83604-94224</Text>
+            <Text style={styles.contactValue}>+91 9999999999</Text>
           </View>
         </View>
 
@@ -108,7 +108,9 @@ export default function ContactScreen() {
           <Ionicons name="earth" size={24} color="#007AFF" />
           <View style={styles.contactTextContainer}>
             <Text style={styles.contactLabel}>Website</Text>
-            <Text style={styles.contactValue}>https://www.autviz.com</Text>
+            <Text style={styles.contactValue}>
+              https://www.GoldCrownlabs.com
+            </Text>
           </View>
         </View>
 
@@ -116,7 +118,9 @@ export default function ContactScreen() {
           <Ionicons name="location" size={24} color="#007AFF" />
           <View style={styles.contactTextContainer}>
             <Text style={styles.contactLabel}>Address</Text>
-            <Text style={styles.contactValue}>Autviz Solutions Office</Text>
+            <Text style={styles.contactValue}>
+              GoldCrownlabs Solutions Office
+            </Text>
           </View>
         </View>
       </View>

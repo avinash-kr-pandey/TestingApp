@@ -14,8 +14,10 @@ import {
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import { useDispatch, useSelector } from "react-redux";
-import { RootState } from "@/app/store/store";
-import { addToCart } from "@/app/store/cartSlice";
+import { RootState } from "@/components/store/store";
+import { addToCart } from "@/components/store/cartSlice";
+// import { RootState } from "@/app/store/store";
+// import { addToCart } from "@/app/store/cartSlice";
 
 const { width: screenWidth } = Dimensions.get("window");
 

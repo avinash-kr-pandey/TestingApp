@@ -1,22 +1,22 @@
-import React from "react";
-import { View, Text, StyleSheet, ScrollView } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
+import React from "react";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
 
 export default function AboutScreen() {
   return (
     <ScrollView style={styles.container}>
       <View style={styles.header}>
         <Ionicons name="business" size={60} color="#007AFF" />
-        <Text style={styles.title}>About Autviz Solutions</Text>
+        <Text style={styles.title}>About GoldCrownlabs Solutions</Text>
       </View>
 
       <View style={styles.content}>
         <Text style={styles.sectionTitle}>Who We Are</Text>
         <Text style={styles.description}>
-          Autviz Solutions is a leading technology company specializing in
-          mobile and web application development. We are committed to delivering
-          high-quality software solutions that drive business growth and enhance
-          user experiences.
+          GoldCrownlabs Solutions is a leading technology company specializing
+          in mobile and web application development. We are committed to
+          delivering high-quality software solutions that drive business growth
+          and enhance user experiences.
         </Text>
 
         <Text style={styles.sectionTitle}>Our Mission</Text>
@@ -50,15 +50,17 @@ export default function AboutScreen() {
         <View style={styles.contactInfo}>
           <View style={styles.contactItem}>
             <Ionicons name="mail" size={20} color="#666" />
-            <Text style={styles.contactText}>hr@autviz.in</Text>
+            <Text style={styles.contactText}>hr@GoldCrownlabs.in</Text>
           </View>
           <View style={styles.contactItem}>
             <Ionicons name="call" size={20} color="#666" />
-            <Text style={styles.contactText}>83604-94224</Text>
+            <Text style={styles.contactText}>+91 9999999999</Text>
           </View>
           <View style={styles.contactItem}>
             <Ionicons name="earth" size={20} color="#666" />
-            <Text style={styles.contactText}>https://www.autviz.com</Text>
+            <Text style={styles.contactText}>
+              https://www.GoldCrownlabs.com
+            </Text>
           </View>
         </View>
       </View>
@@ -78,7 +80,7 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
   title: {
-    fontSize: 24,
+    fontSize: 22,
     fontWeight: "bold",
     marginTop: 10,
     color: "#333",
